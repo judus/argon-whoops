@@ -8,7 +8,7 @@ use InvalidArgumentException;
 
 final readonly class WhoopsConfig
 {
-    public const string DEFAULT_PAGE_TITLE = 'Argon Debug Exception';
+    public const DEFAULT_PAGE_TITLE = 'Argon Debug Exception';
 
     public function __construct(
         public bool $enabled,

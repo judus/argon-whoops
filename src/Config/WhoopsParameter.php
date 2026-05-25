@@ -9,8 +9,8 @@ namespace Maduser\Argon\Whoops\Config;
  */
 final class WhoopsParameter
 {
-    public const string ENABLED = 'whoops.enabled';
-    public const string PAGE_TITLE = 'whoops.pageTitle';
+    public const ENABLED = 'whoops.enabled';
+    public const PAGE_TITLE = 'whoops.pageTitle';
 
     /**
      * @psalm-suppress UnusedConstructor
